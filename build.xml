@@ -306,7 +306,7 @@
             <arg value="${github.repo}" />
             <arg value="release" />
             <arg value="create" />
-            <arg value="${version}" />
+            <arg value="v${version}" />
             <arg value="--target" />
             <arg value="${git.head.after}" />
             <arg value="--title" />
@@ -320,7 +320,7 @@
             <arg value="${github.repo}" />
             <arg value="release" />
             <arg value="upload" />
-            <arg value="${version}" />
+            <arg value="v${version}" />
             <arg value="${dist.loc}/${packagefile}" />
             <arg value="--clobber" />
         </exec>
